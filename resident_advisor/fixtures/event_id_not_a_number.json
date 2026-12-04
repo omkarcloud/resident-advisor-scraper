@@ -1,0 +1,1 @@
+{"errors":[{"message":"Unable to convert the value of the argument `id` to `System.Int32`. Check if the requested type is correct or register a custom type converter.","path":["event"],"extensions":{"fieldName":"event","argumentName":"id","requestedType":"System.Int32","code":"DOWNSTREAM_SERVICE_ERROR","serviceName":"RABE"}}],"data":{"event":null}}
